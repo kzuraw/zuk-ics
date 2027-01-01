@@ -20,7 +20,7 @@ jobs:
       - name: Set up pnpm and Node.js
         uses: pnpm/setup@v3
         with:
-          runtime: node@24
+          runtime: node@26
           cache: true
 
       - name: Lint and type-check
